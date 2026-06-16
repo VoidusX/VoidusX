@@ -15,7 +15,7 @@ Exploring the imaginary world filled with puzzles, obstacles, and suriving lucid
 > Uses Twilight Engine, this project is work in progress.
 
 ## Information
-I am not limited to the Luau programming language, I am a Full-Stack programmer capable of doing website projects to legitimate software projects.
+I am not limited to the Luau programming language, I am a Full-Stack programmer capable of doing projects from websites to legitimate software projects.
 
 There has been works listed on **glitch.com** under the same alias, however they are not longer obtainable as the provider has shut down.
 90% of such works lost to time were Luau projects, 10% were either Javascript or other languages.
