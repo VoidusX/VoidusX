@@ -2,7 +2,7 @@
 ### [My Forgejo Instance](https://git.voidus.dev/voidusx)
 
 ## Major Projects
-### [Sparrow](https://github.com/VoidusX/atomic-sparrow)
+### [Sparrow](https://github.com/VoidusX/sparrow)
 A bootc Arch-based distribution designed around Lua & Luau developed systems, tools, frameworks, etc.
 > Uses Hyprland, Noctalia v5, Neovim, and a custom set of Luau tools. This project is work in progress.
 
